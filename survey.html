@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>VVCE Survey Form</title>
+<style>
+body{
+    margin:0;
+    font-family: Arial, sans-serif;
+    background: linear-gradient(120deg, royalblue, teal);
+}
+.container{
+    background:#fff;
+    width:90%;
+    max-width:600px;
+    margin:40px auto;
+    padding:25px;
+    border-radius:12px;
+}
+h1{
+    text-align:center;
+    color:royalblue;
+}
+label{
+    font-weight:bold;
+}
+input, select, textarea{
+    width:100%;
+    padding:10px;
+    margin:8px 0 15px 0;
+    border-radius:8px;
+    border:1px solid #ccc;
+}
+.section-title{
+    color:teal;
+    margin-top:20px;
+}
+button{
+    background:orange;
+    color:white;
+    border:none;
+    padding:12px;
+    width:100%;
+    border-radius:25px;
+    font-size:16px;
+}
+button:hover{
+    background:royalblue;
+}
+</style>
+</head>
+<body>
+<div class="container">
+<h1>VVCE Survey Form</h1>
+
+<h3 class="section-title">Student Details</h3>
+<label>Name</label>
+<input type="text" placeholder="Enter your name">
+<label>Usn</label>
+<input type="usn" placeholder="Enter your usn">
+<label>Sem</label>
+<input type="sem" placeholder="Enter your semester">
+<label>Email</label>
+<input type="email" placeholder="Enter your email">
+
+<h3 class="section-title">Course & Department</h3>
+<label>Department</label>
+<select>
+<option>Select</option>
+<option>CSE</option>
+<option>ISE</option>
+<option>ECE</option>
+<option>EEE</option>
+<option>ME</option>
+</select>
+
+<h3 class="section-title">Teaching Quality</h3>
+<label>Rating</label>
+<select>
+<option>Excellent</option>
+<option>Good</option>
+<option>Average</option>
+<option>Poor</option>
+</select>
+
+<h3 class="section-title">Infrastructure</h3>
+<label><input type="checkbox"> Classrooms</label><br>
+<label><input type="checkbox"> Labs</label><br>
+<label><input type="checkbox"> Library</label>
+<label><input type="checkbox"> hostel</label>
+ 
+
+<h3 class="section-title">Suggestions</h3>
+<textarea rows="4" placeholder="Write your feedback"></textarea>
+
+<button type="submit">Submit</button>
+</div>
+</body>
+</html>
+
